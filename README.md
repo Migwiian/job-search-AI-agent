@@ -27,11 +27,11 @@ To solve that — and to reclaim the hours I was spending manually checking job 
 ## Features
 
 - 🧠 **Semantic matching** – understands transferable skills, not just keywords. A “Project Manager” role that heavily requires data analysis will still score highly for someone with a research and data engineering background.
-- ⏱️ **Runs every 3 hours** – catches jobs shortly after they’re posted, maximising your application window.
-- 🔁 **Detects duplicate ads** – never sees the same job twice.
-- 📬 **Telegram digest** – a clean, actionable list delivered straight to your phone every morning.
-- 💰 **Extremely low cost** – token usage costs fractions of a cent per day (≈$0.01 – $0.03).
-- 🛠 **Fully automated** – runs on GitHub Actions for free, no server needed.
+-  **Runs every 3 hours** – catches jobs shortly after they’re posted, maximising your application window.
+-  **Detects duplicate ads** – never sees the same job twice.
+-  **Telegram digest** – a clean, actionable list delivered straight to your phone every morning.
+-  **Extremely low cost** – token usage costs fractions of a cent per day (≈$0.01 – $0.03).
+-  **Fully automated** – runs on GitHub Actions for free, no server needed.
 
 ---
 
