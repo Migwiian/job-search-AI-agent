@@ -4,7 +4,7 @@
 
 Job searching is a time‑extensive activity that can easily turn full‑time. This isn’t feasible for most people. I set out to understand what makes it so time‑extensive, and the primary reason is that you have to apply for a job as soon as possible. The shorter the time between a job being posted and your application landing in the recruiter’s inbox, the higher your chances. Recruiters often receive thousands of applications for a single role, and high chances are they’ll only scan the first 50–100. If your résumé is the 700th, it may never even be read.
 
-To solve that — and to reclaim the hours I was spending manually checking job boards — **I built an AI‑powered personal job agent that automatically monitors job openings, scores them against my exact skills and experience, and sends me a clean, curated list of the top 7–10 matches every morning via Telegram.**
+To solve that — and to reclaim the hours I was spending manually checking job boards — **I built an AI‑powered personal job agent that automatically monitors job openings, scores them against my exact skills and experience, and sends me a clean, curated list of the top 7–10 matches every morning via Teqwenlegram.**
 
 ---
 
